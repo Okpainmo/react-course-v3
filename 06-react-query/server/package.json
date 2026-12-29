@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node initiate && nodemon server",
+    "start": "node initiate && node initiate && nodemon server",
     "local-server": "nodemon localDataServer"
   },
   "keywords": [],
